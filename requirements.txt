@@ -1,0 +1,6 @@
+# The backend uses the Python 3.12 standard library only.
+# No third-party packages are required for the API or the CLI.
+#
+# Optional development tools:
+#   ruff    - linter and formatter
+#   pytest  - test runner
